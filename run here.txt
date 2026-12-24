@@ -1,0 +1,3 @@
+
+open CMD
+.\venv\Scripts\python.exe predict_email.py
